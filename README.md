@@ -1,6 +1,6 @@
 # SkySpy — UAV CAD, SimScale CFD & FDM Workflow
 
-Aerodynamic design, CFD validation, and additive manufacturing artifacts for the **SkySpy** UAV airframe, co-developed with **Saatvik S (Ollie)** at Dayananda Sagar University.
+Aerodynamic design, CFD validation, and additive manufacturing artifacts for the **SkySpy** UAV airframe, co-developed with **Saatvik S ** at Dayananda Sagar University.
 
 ## Highlights
 - **CFD Setup:** Steady-state incompressible RANS with $k-\omega$ SST turbulence modeling in SimScale (1,000 iterations).
